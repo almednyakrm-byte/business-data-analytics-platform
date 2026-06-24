@@ -1,0 +1,35 @@
+{
+  "project_name": "منصة تحليل البيانات للأعمال",
+  "project_type": "business_intelligence",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "شركات",
+    "مستخدمين",
+    "تحليلات"
+  ],
+  "pages": [
+    "dashboard",
+    "login",
+    "register",
+    "list_companies",
+    "list_users",
+    "analyze_data"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "dashboard",
+      "list_companies",
+      "list_users"
+    ],
+    "admin": [
+      "dashboard",
+      "list_companies",
+      "list_users",
+      "analyze_data"
+    ]
+  }
+}
